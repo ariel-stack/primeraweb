@@ -1,14 +1,64 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Primera Página Web</title>
-</head>
-<body>
-    <h1>Hola Mundo</h1>
-    <hr>
-    <h1>Bienvenidos a mi primera página web</h1>
-</body>
+<!-- comentarios -->
+<html lang ="esp">
+    <head>
+        <!-- cabecera , no se ve el contenido en esta parte exepto el titulo  -->
+         <meta http-equiv="X-UA-Compatible" content="IE=edge">  
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <title>Mi Primera Pagina Web </title>
+        
+    </head>
+    <body style="color:aqua;">
+        <!-- cuerpo de la pagina, es todo el contenido de nuestra pagina -->
+         <!-- cabeceras h titulo -->
+         <h1>Hola mundo primera pagina </h1>
+         <h2>subtitulo </h2>
+         <h3>subtitulo del subtitulo </h3>
+         <h4>Hola mundo primera pagina </h4>
+         <h6>Hola mundo primera pagina </h6>
+         <!--la etiqueta br realiza un salto de linea horizontal1-->
+         <br>
+         <!--   la etiqueta p de parrafo crea un parrrafo dentro del html-->
+            <!--lorem*numero de cuantas lineas se quira crear para un parrafo -->
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ratione corporis quaerat tempora dignissimos ipsa voluptas optio nesciunt nostrum labore asperiores quo non reprehenderit, nobis odio vitae velit laborum molestias. Necessitatibus!
+            Nulla, dolorem neque quis, a atque officia minima dolore quaerat odit laboriosam officiis autem voluptatem excepturi. Beatae blanditiis nihil ullam, id dolorum saepe tenetur dolores, excepturi cum nesciunt laudantium harum!
+            Et eveniet cupiditate, autem reprehenderit minus minima deleniti saepe incidunt impedit eum iure labore voluptatem, quaerat debitis fugiat? Unde placeat quae ullam accusamus laudantium commodi eos minima facilis! Eaque, aspernatur! </p>
+          <p>Nombre: Ariel Pilliza</p>
+          <br>
+          <p>Edad:18</p>    
+          <!--creamos un contenedor section que se utiliza para crear paginas web-->
+         <!-- todo lo q este dentro de las secciones o etiquetas se aplicara a lo q esta dentro del contenedor-->
+          <section style="color:black;">
+            <h2 style="color:red; font-size: 50px; text-align: center;">HTML</h2>
+            <!-- width para poner la anchura -->
+             <!--div permite subir bajar y mover derecha o izquierda-->
+            <div style="width: 50%; border: solid 1px;">
+                <p>
+                Hmtl es un lenguaje de marcado que se utiliza para crear paginas web, 
+                Es el lenguaje de marcado estandar para la creacion de documentos en la World wide web.
+                Html se compone de una serie de elementos que se utilizan para estructurar y presentar 
+                el contenido de una pagina web. Estos elementos incluyen encabezados, parrafos, listas, enlaces, imagenes, tablas, formularios, entre otros.
+                Html es un lenguaje muy flexible y se puede utilizar para crear una amplia variedad de sitios web, 
+                desde simples paginas estaticas hasta aplicaciones web complejas.
+            </p>
+        </div>
+          </section>
+          <!--reamos un contenedor para rutas 
+          rutas:son direcciones de contenido o de paginas web-
+          rutas absolutas: direccion completa de url
+          rutas relativas: direccion de un solo componente-->
+          <div>
+            <h3>Ir a un recurso de youtube</h3>
+            <!--href significa hyper reference, es decir 
+            referencia a un recurso externo, se utiliza para crear enlaces a otras paginas web-->
+            <!--target="_blank" abre el enlace en una nueva pestaña-->
+            <a href="https://youtu.be/BcFArgNS_KU?si=tfFUVJAzZpccLJXb" target="_blank">Ir al video</a>
+          </div>
+            <h3>Ir a contacto</h3>
+    <!--vistas/contacto.html es la ruta relativa al archivo de contacto -->
+    <a href="vistas/contacto.html">contacto</a>
+    </body>
+
+
 </html>
