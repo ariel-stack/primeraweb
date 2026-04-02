@@ -1,0 +1,32 @@
+/*aqui van los estilos de la css*/
+/*estilos universales*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+/*estilos del body
+RGB combinacion de los tres colores primarios
+R-Rojo
+G-verde
+B-Azul
+Cuando utilizamos este tipo de colores el rango 
+esta en 8bytes eso quiere decir de 0-256*/
+body{
+    /*codigo exadecimal de color*/
+    background-color: rgb(214,212,212);
+    font-family: Arial, sans-serif;
+}
+h1{
+    background-color: rgb(24, 182, 182);
+    text-align: left;
+    color:blueviolet;
+    font-family:Mojangles, cursive;
+    font-size: 50px;
+    width:50%;
+    margin: 20px;
+margin-top: 50 px;
+}
+div{
+    background-color: sandybrown;
+}
